@@ -1,0 +1,782 @@
+[
+  {
+    "id": 605400,
+    "fullName": "Aaron Nola",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 664761,
+    "fullName": "Alec Bohm",
+    "position": "3B",
+    "teamId": 143
+  },
+  {
+    "id": 669016,
+    "fullName": "Brandon Marsh",
+    "position": "LF",
+    "teamId": 143
+  },
+  {
+    "id": 662144,
+    "fullName": "Brian Keller",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 650559,
+    "fullName": "Bryan De La Cruz",
+    "position": "OF",
+    "teamId": 143
+  },
+  {
+    "id": 547180,
+    "fullName": "Bryce Harper",
+    "position": "1B",
+    "teamId": 143
+  },
+  {
+    "id": 681082,
+    "fullName": "Bryson Stott",
+    "position": "2B",
+    "teamId": 143
+  },
+  {
+    "id": 663767,
+    "fullName": "Chase Shugart",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 650911,
+    "fullName": "Cristopher S\u00e1nchez",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 656537,
+    "fullName": "Derek Hill",
+    "position": "RF",
+    "teamId": 143
+  },
+  {
+    "id": 624641,
+    "fullName": "Edmundo Sosa",
+    "position": "LF",
+    "teamId": 143
+  },
+  {
+    "id": 687282,
+    "fullName": "Gabriel Rincones Jr.",
+    "position": "RF",
+    "teamId": 143
+  },
+  {
+    "id": 596117,
+    "fullName": "Garrett Stubbs",
+    "position": "C",
+    "teamId": 143
+  },
+  {
+    "id": 592663,
+    "fullName": "J.T. Realmuto",
+    "position": "C",
+    "teamId": 143
+  },
+  {
+    "id": 666200,
+    "fullName": "Jes\u00fas Luzardo",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 661395,
+    "fullName": "Jhoan Duran",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 680742,
+    "fullName": "Jonathan Bowlan",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 621237,
+    "fullName": "Jos\u00e9 Alvarado",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 702222,
+    "fullName": "Justin Crawford",
+    "position": "CF",
+    "teamId": 143
+  },
+  {
+    "id": 679775,
+    "fullName": "Kyle Backhus",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 656941,
+    "fullName": "Kyle Schwarber",
+    "position": "DH",
+    "teamId": 143
+  },
+  {
+    "id": 689147,
+    "fullName": "Orion Kerkering",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 686751,
+    "fullName": "Seth Johnson",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 641835,
+    "fullName": "Tim Mayza",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 607208,
+    "fullName": "Trea Turner",
+    "position": "SS",
+    "teamId": 143
+  },
+  {
+    "id": 554430,
+    "fullName": "Zack Wheeler",
+    "position": "P",
+    "teamId": 143
+  },
+  {
+    "id": 663586,
+    "fullName": "Austin Riley",
+    "position": "3B",
+    "teamId": 144
+  },
+  {
+    "id": 693821,
+    "fullName": "Bryce Elder",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 519242,
+    "fullName": "Chris Sale",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 664849,
+    "fullName": "Danny Young",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 800311,
+    "fullName": "Didier Fuentes",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 642086,
+    "fullName": "Dominic Smith",
+    "position": "DH",
+    "teamId": 144
+  },
+  {
+    "id": 686948,
+    "fullName": "Drake Baldwin",
+    "position": "C",
+    "teamId": 144
+  },
+  {
+    "id": 689266,
+    "fullName": "Dylan Dodd",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 669276,
+    "fullName": "Dylan Lee",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 642201,
+    "fullName": "Eli White",
+    "position": "RF",
+    "teamId": 144
+  },
+  {
+    "id": 622694,
+    "fullName": "Elieser Hern\u00e1ndez",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 656550,
+    "fullName": "Grant Holmes",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 805347,
+    "fullName": "Jim Jarvis",
+    "position": "SS",
+    "teamId": 144
+  },
+  {
+    "id": 663698,
+    "fullName": "Joey Bart",
+    "position": "C",
+    "teamId": 144
+  },
+  {
+    "id": 622761,
+    "fullName": "Jorge Mateo",
+    "position": "SS",
+    "teamId": 144
+  },
+  {
+    "id": 527048,
+    "fullName": "Mart\u00edn P\u00e9rez",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 621566,
+    "fullName": "Matt Olson",
+    "position": "1B",
+    "teamId": 144
+  },
+  {
+    "id": 643289,
+    "fullName": "Mauricio Dub\u00f3n",
+    "position": "LF",
+    "teamId": 144
+  },
+  {
+    "id": 671739,
+    "fullName": "Michael Harris II",
+    "position": "CF",
+    "teamId": 144
+  },
+  {
+    "id": 573262,
+    "fullName": "Mike Yastrzemski",
+    "position": "LF",
+    "teamId": 144
+  },
+  {
+    "id": 645277,
+    "fullName": "Ozzie Albies",
+    "position": "2B",
+    "teamId": 144
+  },
+  {
+    "id": 628452,
+    "fullName": "Raisel Iglesias",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 625643,
+    "fullName": "Reynaldo L\u00f3pez",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 660670,
+    "fullName": "Ronald Acu\u00f1a Jr.",
+    "position": "RF",
+    "teamId": 144
+  },
+  {
+    "id": 641755,
+    "fullName": "Tyler Kinley",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 682989,
+    "fullName": "Victor Mederos",
+    "position": "P",
+    "teamId": 144
+  },
+  {
+    "id": 645305,
+    "fullName": "Ali S\u00e1nchez",
+    "position": "C",
+    "teamId": 147
+  },
+  {
+    "id": 642708,
+    "fullName": "Amed Rosario",
+    "position": "3B",
+    "teamId": 147
+  },
+  {
+    "id": 683409,
+    "fullName": "Angel Chivilli",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 683011,
+    "fullName": "Anthony Volpe",
+    "position": "SS",
+    "teamId": 147
+  },
+  {
+    "id": 669224,
+    "fullName": "Austin Wells",
+    "position": "C",
+    "teamId": 147
+  },
+  {
+    "id": 700250,
+    "fullName": "Ben Rice",
+    "position": "1B",
+    "teamId": 147
+  },
+  {
+    "id": 687396,
+    "fullName": "Brent Headrick",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 693645,
+    "fullName": "Cam Schlittler",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 666808,
+    "fullName": "Camilo Doval",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 670280,
+    "fullName": "David Bednar",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 518585,
+    "fullName": "Fernando Cruz",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 543037,
+    "fullName": "Gerrit Cole",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 691176,
+    "fullName": "Jasson Dom\u00ednguez",
+    "position": "RF",
+    "teamId": 147
+  },
+  {
+    "id": 665862,
+    "fullName": "Jazz Chisholm Jr.",
+    "position": "2B",
+    "teamId": 147
+  },
+  {
+    "id": 676609,
+    "fullName": "Jos\u00e9 Caballero",
+    "position": "SS",
+    "teamId": 147
+  },
+  {
+    "id": 608331,
+    "fullName": "Max Fried",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 680474,
+    "fullName": "Max Schuemann",
+    "position": "LF",
+    "teamId": 147
+  },
+  {
+    "id": 621112,
+    "fullName": "Paul Blackburn",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 502671,
+    "fullName": "Paul Goldschmidt",
+    "position": "1B",
+    "teamId": 147
+  },
+  {
+    "id": 641857,
+    "fullName": "Ryan McMahon",
+    "position": "3B",
+    "teamId": 147
+  },
+  {
+    "id": 677960,
+    "fullName": "Ryan Weathers",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 642232,
+    "fullName": "Ryan Yarbrough",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 682987,
+    "fullName": "Spencer Jones",
+    "position": "CF",
+    "teamId": 147
+  },
+  {
+    "id": 657612,
+    "fullName": "Tim Hill",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 663757,
+    "fullName": "Trent Grisham",
+    "position": "CF",
+    "teamId": 147
+  },
+  {
+    "id": 701542,
+    "fullName": "Will Warren",
+    "position": "P",
+    "teamId": 147
+  },
+  {
+    "id": 669743,
+    "fullName": "Alex Call",
+    "position": "LF",
+    "teamId": 119
+  },
+  {
+    "id": 681911,
+    "fullName": "Alex Vesia",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 681624,
+    "fullName": "Andy Pages",
+    "position": "CF",
+    "teamId": 119
+  },
+  {
+    "id": 592779,
+    "fullName": "Brock Stewart",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 687221,
+    "fullName": "Dalton Rushing",
+    "position": "C",
+    "teamId": 119
+  },
+  {
+    "id": 683618,
+    "fullName": "Edgardo Henriquez",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 621242,
+    "fullName": "Edwin D\u00edaz",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 672613,
+    "fullName": "Eliezer Alfonzo",
+    "position": "C",
+    "teamId": 119
+  },
+  {
+    "id": 686218,
+    "fullName": "Emmet Sheehan",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 571771,
+    "fullName": "Enrique Hern\u00e1ndez",
+    "position": "1B",
+    "teamId": 119
+  },
+  {
+    "id": 641778,
+    "fullName": "Eric Lauer",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 623465,
+    "fullName": "Evan Phillips",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 518692,
+    "fullName": "Freddie Freeman",
+    "position": "1B",
+    "teamId": 119
+  },
+  {
+    "id": 676263,
+    "fullName": "Jack Dreyer",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 680736,
+    "fullName": "Justin Wrobleski",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 663656,
+    "fullName": "Kyle Tucker",
+    "position": "RF",
+    "teamId": 119
+  },
+  {
+    "id": 571970,
+    "fullName": "Max Muncy",
+    "position": "3B",
+    "teamId": 119
+  },
+  {
+    "id": 500743,
+    "fullName": "Miguel Rojas",
+    "position": "2B",
+    "teamId": 119
+  },
+  {
+    "id": 605141,
+    "fullName": "Mookie Betts",
+    "position": "SS",
+    "teamId": 119
+  },
+  {
+    "id": 808963,
+    "fullName": "Roki Sasaki",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 660271,
+    "fullName": "Shohei Ohtani",
+    "position": "TWP",
+    "teamId": 119
+  },
+  {
+    "id": 656945,
+    "fullName": "Tanner Scott",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 606192,
+    "fullName": "Teoscar Hern\u00e1ndez",
+    "position": "LF",
+    "teamId": 119
+  },
+  {
+    "id": 669242,
+    "fullName": "Tommy Edman",
+    "position": "2B",
+    "teamId": 119
+  },
+  {
+    "id": 694361,
+    "fullName": "Will Klein",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 808967,
+    "fullName": "Yoshinobu Yamamoto",
+    "position": "P",
+    "teamId": 119
+  },
+  {
+    "id": 622608,
+    "fullName": "Antonio Senzatela",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 690924,
+    "fullName": "Braxton Fulford",
+    "position": "DH",
+    "teamId": 115
+  },
+  {
+    "id": 657514,
+    "fullName": "Brennan Bernardino",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 664954,
+    "fullName": "Brett Sullivan",
+    "position": "C",
+    "teamId": 115
+  },
+  {
+    "id": 694249,
+    "fullName": "Cole Carrigg",
+    "position": "CF",
+    "teamId": 115
+  },
+  {
+    "id": 666397,
+    "fullName": "Edouard Julien",
+    "position": "2B",
+    "teamId": 115
+  },
+  {
+    "id": 678662,
+    "fullName": "Ezequiel Tovar",
+    "position": "SS",
+    "teamId": 115
+  },
+  {
+    "id": 687312,
+    "fullName": "Gabriel Hughes",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 696100,
+    "fullName": "Hunter Goodman",
+    "position": "C",
+    "teamId": 115
+  },
+  {
+    "id": 664983,
+    "fullName": "Jake McCarthy",
+    "position": "CF",
+    "teamId": 115
+  },
+  {
+    "id": 623474,
+    "fullName": "Jimmy Herget",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 605447,
+    "fullName": "Jordan Romano",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 675848,
+    "fullName": "Juan Mejia",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 607536,
+    "fullName": "Kyle Freeland",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 691720,
+    "fullName": "Kyle Karros",
+    "position": "3B",
+    "teamId": 115
+  },
+  {
+    "id": 547179,
+    "fullName": "Michael Lorenzen",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 666160,
+    "fullName": "Mickey Moniak",
+    "position": "LF",
+    "teamId": 115
+  },
+  {
+    "id": 663372,
+    "fullName": "Ryan Feltner",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 681198,
+    "fullName": "TJ Rumfield",
+    "position": "1B",
+    "teamId": 115
+  },
+  {
+    "id": 685299,
+    "fullName": "Tanner Gordon",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 608372,
+    "fullName": "Tomoyuki Sugano",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 687859,
+    "fullName": "Troy Johnston",
+    "position": "RF",
+    "teamId": 115
+  },
+  {
+    "id": 671289,
+    "fullName": "Tyler Freeman",
+    "position": "RF",
+    "teamId": 115
+  },
+  {
+    "id": 680767,
+    "fullName": "Victor Vodnik",
+    "position": "P",
+    "teamId": 115
+  },
+  {
+    "id": 650489,
+    "fullName": "Willi Castro",
+    "position": "2B",
+    "teamId": 115
+  },
+  {
+    "id": 688642,
+    "fullName": "Zach Agnos",
+    "position": "P",
+    "teamId": 115
+  }
+]

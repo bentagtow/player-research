@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-ssr/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+mlb-fantasy-app-project-plan.md
